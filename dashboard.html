@@ -87,7 +87,7 @@
 <div class="main-content">
     <div class="page-header">
         <h1>INVENTORY OVERVIEW</h1>
-        <p>summary inventory of the containers: boxes and cages, medicine, and feeds.</p>
+        <p class="fst-italic">summary inventory of the containers: boxes and cages, medicine, and feeds.</p>
     </div>
 
     <div class="overview-cards">
@@ -118,7 +118,7 @@
         <div class="detail-row">
         <div>
     <h2 class="text-center">Reserved Boxes</h2>
-    <p class="text-center">Boxes that are currently reserved from booking.</p>
+    <p class="text-table">Boxes that are currently reserved from booking.</p>
         <table class="table w-100 table-bordered text-center">
               <thead class="table-light">
                 <tr>
@@ -144,13 +144,13 @@
 
             </table>
 
-            <button class="btn btn-primary w-100">View Reserved Boxes</button>    
+            <button class="btn btn-primary d-block mx-auto">View Reserved Boxes</button>    
             </div>
 
 
     <div>
     <h2 class="text-center">Reserved Cages</h2>
-    <p class="text-center">Cages that are currently reserved from booking.</p>
+    <p class="text-table">Cages that are currently reserved from booking.</p>
         <table class="table w-100 table-bordered text-center">
               <thead class="table-light">
                 <tr>
@@ -176,13 +176,13 @@
 
             </table>
 
-            <button class="btn btn-primary w-100">View Reserved Cages</button>
+            <button class="btn btn-primary d-block mx-auto">View Reserved Cages</button>
 
                 </div>
                 
     <div>
     <h2 class="text-center">Medicine</h2>
-    <p class="text-center">Medicine items that are already opened:</p>
+    <p class="text-table">Medicine items that are already opened:</p>
         <table class="table w-100 table-bordered text-center">
               <thead class="table-light">
                 <tr>
@@ -214,8 +214,10 @@
             </tbody>
 
         </table>
+        
+        <a class="btn btn-primary mx-auto " href="opened-med.html" role="button">Link</a>
 
-        <p class="text-center">Medicine items that are low on stock (less than 5 items):
+        <p class="text-table">Medicine items that are low on stock (less than 5 items):
         </p>
         <table class="table w-100 table-bordered text-center">
               <thead class="table-light">
@@ -246,12 +248,46 @@
             </tbody>
 
         </table>
-
+       
+        <button class="btn btn-primary d-block mx-auto">View Details</button>
+        
     </div>
 
     <div>
     <h2 class="text-center">Feeds</h2>
-    <p class="text-center">Feeds that are currently open:</p>
+    <p class="text-table">Feeds that are currently open:</p>
+        <table class="table w-100 table-bordered text-center">
+              <thead class="table-light">
+                <tr>
+                  <th>ID</th>
+                  <th>Feed Type</th>
+                  <th>Feed Name</th>
+                </tr>
+              </thead>
+
+            <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Pellet</td>
+                  <td>Feed A</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Crumbles</td>
+                  <td>Feed B</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Powder</td>
+                  <td>Feed C</td>
+                </tr>
+
+            </tbody>
+            
+            </table>
+            <button class="btn btn-primary d-block mx-auto mb-3">View Details</button>
+
+        <p class="text-table">Feeds sacks that are low on stock (1 sack remaining):</p>
         <table class="table w-100 table-bordered text-center">
               <thead class="table-light">
                 <tr>
@@ -280,36 +316,7 @@
             </tbody>
 
             </table>
-
-        <p class="text-center">Feeds sacks that are low on stock (1 sack remaining):</p>
-        <table class="table w-100 table-bordered text-center">
-              <thead class="table-light">
-                <tr>
-                  <th>ID</th>
-                  <th>Feed Type</th>
-                  <th>Feed Name</th>
-                </tr>
-              </thead>
-
-            <tbody>
-                <tr>
-                  <td>1</td>
-                  <td>Pellet</td>
-                  <td>Feed A</td>
-                </tr>
-                <tr>
-                  <td>2</td>
-                  <td>Crumbles</td>
-                  <td>Feed B</td>
-                </tr>
-                <tr>
-                  <td>3</td>
-                  <td>Powder</td>
-                  <td>Feed C</td>
-                </tr>
-            </tbody>
-
-            </table>
+            <button class="btn btn-primary d-block mx-auto ">View Details</button>
 
                 </div>
             </div>
