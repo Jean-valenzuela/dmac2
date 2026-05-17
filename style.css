@@ -219,3 +219,10 @@ main {
     text-align: center;
     color: #585454;
 }
+
+.row-type {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 300px));
+    gap: 10px;
+    margin-bottom: 20px;
+}
